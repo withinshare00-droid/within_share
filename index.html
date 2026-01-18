@@ -1,0 +1,411 @@
+{\rtf1\ansi\ansicpg950\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-TW">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>within\'92 share salon - OFFICIAL PRICE LIST</title>\
+    <script src="https://cdn.tailwindcss.com"></script>\
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@600&display=swap" rel="stylesheet">\
+    <style>\
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');\
+\
+        :root \{\
+            --bg-main: #f7f8ef;\
+            --black: #000000;\
+            --gray: #666666;\
+            --line: #dcdcdc;\
+        \}\
+\
+        body \{\
+            font-family: 'Noto Sans TC', sans-serif;\
+            font-weight: 600;\
+            background-color: #ffffff;\
+            color: var(--black);\
+            -webkit-font-smoothing: antialiased;\
+        \}\
+\
+        .futura \{\
+            font-family: 'Montserrat', sans-serif;\
+            font-weight: 500;\
+            letter-spacing: 0.15em;\
+            text-transform: uppercase;\
+        \}\
+\
+        .screenshot-area \{\
+            max-width: 480px;\
+            margin: 0 auto;\
+            background-color: var(--bg-main);\
+            position: relative;\
+            border: 1px solid var(--black);\
+        \}\
+\
+        .logo-container \{\
+            width: 140px;\
+            margin: 0 auto;\
+            display: flex;\
+            justify-content: center;\
+            align-items: center;\
+        \}\
+\
+        .logo-img \{\
+            width: 100%;\
+            height: auto;\
+            display: block;\
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));\
+        \}\
+\
+        .nav-container \{\
+            display: flex;\
+            border-bottom: 1px solid var(--black);\
+            border-top: 1px solid var(--black);\
+        \}\
+\
+        .nav-item \{\
+            flex: 1;\
+            padding: 1.5rem 0;\
+            text-align: center;\
+            font-size: 0.7rem;\
+            transition: all 0.3s ease;\
+            cursor: pointer;\
+        \}\
+\
+        .nav-item.active \{\
+            background-color: var(--black);\
+            color: var(--bg-main);\
+        \}\
+\
+        .section-header \{\
+            display: flex;\
+            align-items: center;\
+            justify-content: center;\
+            margin-bottom: 1.8rem;\
+            padding-bottom: 0.5rem;\
+            border-bottom: 1.5px solid var(--black);\
+        \}\
+\
+        .section-title \{\
+            font-size: 1.05rem;\
+            letter-spacing: 0.18em;\
+            font-weight: 600;\
+        \}\
+\
+        .price-item \{\
+            display: flex;\
+            justify-content: space-between;\
+            align-items: baseline;\
+            margin-bottom: 1.2rem;\
+            font-size: 0.9rem;\
+        \}\
+\
+        .price-label \{\
+            position: relative;\
+            z-index: 1;\
+            background-color: var(--bg-main);\
+            padding-right: 10px;\
+        \}\
+\
+        .price-dots \{\
+            flex-grow: 1;\
+            border-bottom: 0.5px solid var(--black);\
+            opacity: 0.15;\
+            margin-bottom: 4px;\
+        \}\
+\
+        .price-val \{\
+            padding-left: 10px;\
+            font-size: 0.85rem;\
+        \}\
+\
+        .grid-container \{\
+            margin-top: 1rem;\
+            border: 0.5px solid var(--black);\
+            display: grid;\
+            grid-template-columns: repeat(4, 1fr);\
+            background-color: var(--black);\
+            gap: 0.5px;\
+        \}\
+\
+        .grid-cell \{\
+            background-color: var(--bg-main);\
+            padding: 12px 4px;\
+            text-align: center;\
+        \}\
+\
+        .cell-label \{\
+            font-size: 0.6rem;\
+            display: block;\
+            margin-bottom: 4px;\
+            color: var(--gray);\
+        \}\
+\
+        .cell-price \{\
+            font-size: 0.75rem;\
+        \}\
+\
+        .contact-section \{\
+            padding: 3rem 2.5rem;\
+            border-top: 1px solid var(--black);\
+            text-align: center;\
+        \}\
+\
+        .booking-btn \{\
+            display: block;\
+            width: 100%;\
+            background-color: var(--black);\
+            color: var(--bg-main);\
+            padding: 1.2rem;\
+            margin-bottom: 2rem;\
+            font-size: 0.8rem;\
+            letter-spacing: 0.3em;\
+            transition: opacity 0.3s;\
+            text-decoration: none;\
+        \}\
+\
+        .booking-btn:hover \{\
+            opacity: 0.9;\
+        \}\
+\
+        .ig-link \{\
+            transition: opacity 0.3s;\
+            display: inline-flex;\
+            align-items: center;\
+            justify-content: center;\
+            color: var(--black);\
+        \}\
+        \
+        .ig-link:hover \{\
+            opacity: 0.6;\
+        \}\
+\
+        #download-trigger \{\
+            cursor: pointer;\
+            transition: opacity 0.3s;\
+        \}\
+        \
+        #download-trigger:hover \{\
+            opacity: 0.5;\
+        \}\
+\
+        @keyframes slideUp \{\
+            from \{ opacity: 0; transform: translateY(15px); \}\
+            to \{ opacity: 1; transform: translateY(0); \}\
+        \}\
+\
+        .animate-up \{\
+            animation: slideUp 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;\
+        \}\
+    </style>\
+</head>\
+<body class="py-16 px-4">\
+\
+    <div class="screenshot-area">\
+        <!-- \uc0\u38913 \u39318 \u27161 \u35468 \u21312 \u22602  -->\
+        <header class="pt-24 pb-20 px-10 text-center">\
+            <div class="logo-container">\
+                <img src="within' \uc0\u26041 \u24418 logo.png" alt="within' share salon logo" class="logo-img">\
+            </div>\
+        </header>\
+\
+        <!-- \uc0\u23566 \u35261 \u20999 \u25563  -->\
+        <nav class="nav-container futura">\
+            <div onclick="switchTab('price')" id="btn-price" class="nav-item active">Price List</div>\
+            <div onclick="switchTab('notes')" id="btn-notes" class="nav-item">Notice</div>\
+        </nav>\
+\
+        <!-- \uc0\u20027 \u20839 \u23481 \u21312  -->\
+        <main class="p-10 min-h-[700px]">\
+            <!-- \uc0\u20729 \u30446 \u34920 \u20998 \u38913  -->\
+            <div id="tab-price" class="animate-up">\
+                <!-- 01 Cut & Wash -->\
+                <section class="mb-12">\
+                    <div class="section-header futura">\
+                        <span class="section-title">01 / Cut & Wash</span>\
+                    </div>\
+                    <div class="space-y-4">\
+                        <div class="price-item"><span class="price-label">\uc0\u35373 \u35336 \u21098 \u39662 </span><span class="price-dots"></span><span class="price-val futura">$1,000</span></div>\
+                        <div class="price-item"><span class="price-label">\uc0\u23567 \u23401 \u21098 \u39662  (12\u27506 )</span><span class="price-dots"></span><span class="price-val futura">$800</span></div>\
+                        <div class="price-item"><span class="price-label">\uc0\u28687 \u28023 \u21098 \u39662 </span><span class="price-dots"></span><span class="price-val futura">$200</span></div>\
+                        <div class="price-item"><span class="price-label">\uc0\u27927 \u39662 </span><span class="price-dots"></span><span class="price-val futura">$800</span></div>\
+                        <div class="price-item"><span class="price-label">\uc0\u27927 \u39662 \u36896 \u22411 </span><span class="price-dots"></span><span class="price-val futura">$1,200</span></div>\
+                    </div>\
+                </section>\
+\
+                <!-- 02 Perm -->\
+                <section class="mb-12">\
+                    <div class="section-header futura">\
+                        <span class="section-title">02 / Perm</span>\
+                    </div>\
+                    <div class="space-y-10">\
+                        <div class="price-item"><span class="price-label">\uc0\u23616 \u37096 \u29145 \u39662 </span><span class="price-dots"></span><span class="price-val futura">$1,500 UP</span></div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u28331 \u22609 \u22411  / \u32302 \u27611 \u29145 \u39662 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$4,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$4,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$5,000</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$5,500</span></div>\
+                            </div>\
+                        </div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u36074 \u22320 \u29145 \u39662 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$3,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$4,000</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$4,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$5,000</span></div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </section>\
+\
+                <!-- 03 Color -->\
+                <section class="mb-12">\
+                    <div class="section-header futura">\
+                        <span class="section-title">03 / Coloring</span>\
+                    </div>\
+                    <div class="space-y-10">\
+                        <div class="space-y-4">\
+                            <div class="price-item"><span class="price-label">\uc0\u26893 \u29289 \u24615 \u26579 \u39662 </span><span class="price-dots"></span><span class="price-val futura">$2,800</span></div>\
+                            <div class="price-item"><span class="price-label">\uc0\u39662 \u33394 \u24179 \u34913 </span><span class="price-dots"></span><span class="price-val futura">$1,000-1,500</span></div>\
+                            <div class="price-item"><span class="price-label">\uc0\u39662 \u26681 \u35036 \u26579 </span><span class="price-dots"></span><span class="price-val futura">$1,800</span></div>\
+                        </div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u21934 \u33394 \u26579 \u39662 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$2,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$3,000</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$3,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$4,000</span></div>\
+                            </div>\
+                        </div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u21435 \u33394 \u28418 \u33394 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$1,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$3,200</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$3,600</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$4,000</span></div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </section>\
+\
+                <!-- 04 Treatment -->\
+                <section class="mb-8">\
+                    <div class="section-header futura">\
+                        <span class="section-title">04 / Treatment</span>\
+                    </div>\
+                    <div class="space-y-10">\
+                        <div class="price-item"><span class="price-label">\uc0\u23560 \u26989 \u38957 \u30382 \u39178 \u35703 </span><span class="price-dots"></span><span class="price-val futura">$1,000-1,500</span></div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u26579 \u29145 \u37325 \u32622 \u20462 \u35703 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$1,200</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$1,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$1,800</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$2,100</span></div>\
+                            </div>\
+                        </div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u29029 \u27963 \u38957 \u39662 \u20462 \u35703 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$2,000</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$2,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$3,000</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$3,500</span></div>\
+                            </div>\
+                        </div>\
+                        <div>\
+                            <p class="text-sm mb-4">\uc0\u29029 \u27963 \u38957 \u30382 \u38957 \u39662 \u20462 \u35703 </p>\
+                            <div class="grid-container futura">\
+                                <div class="grid-cell"><span class="cell-label">S</span><span class="cell-price">$3,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">M</span><span class="cell-price">$4,000</span></div>\
+                                <div class="grid-cell"><span class="cell-label">L</span><span class="cell-price">$4,500</span></div>\
+                                <div class="grid-cell"><span class="cell-label">XL</span><span class="cell-price">$5,000</span></div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </section>\
+            </div>\
+\
+            <!-- Notice \uc0\u20998 \u38913  -->\
+            <div id="tab-notes" class="hidden animate-up">\
+                <div class="border border-black p-8">\
+                    <h3 class="futura text-sm mb-10 tracking-[0.3em] text-center font-bold">Important Notice</h3>\
+                    <div class="space-y-10 text-sm">\
+                        <div class="flex gap-4">\
+                            <span class="futura text-[10px] pt-1">01</span>\
+                            <p class="leading-loose">\
+                                \uc0\u38263 \u24230 \u22522 \u28310 \u65306 <br>\
+                                S \uc0\u32819 \u19979  / M \u32937 \u19978  / L \u33016 \u19978  / XL \u33016 \u19979 \u12290 <br>\
+                                <span class="text-gray-500 text-xs font-normal">\uc0\u23526 \u38555 \u21028 \u26039 \u20381 \u35373 \u35336 \u24107 \u29694 \u22580 \u35566 \u35426 \u28858 \u28310 \u12290 </span>\
+                            </p>\
+                        </div>\
+                        <div class="flex gap-4">\
+                            <span class="futura text-[10px] pt-1">02</span>\
+                            <p class="leading-loose">\
+                                \uc0\u28858 \u32173 \u35703 \u26381 \u21209 \u32048 \u31680 \u33287 \u21697 \u36074 \u65292 \u24314 \u35696 \u24744 \u25552 \u21069  3-7 \u22825 \u23436 \u25104 \u38928 \u32004 \u12290 \
+                            </p>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </main>\
+\
+        <!-- \uc0\u32879 \u32097 \u33287 \u38928 \u32004 \u21312 \u22602  -->\
+        <section class="contact-section">\
+            <a href="https://www.instagram.com/within.share/" target="_blank" class="booking-btn futura">\
+                \uc0\u31435 \u21363 \u38928 \u32004  BOOK NOW\
+            </a>\
+            <div class="flex flex-col items-center gap-4">\
+                <span class="futura text-[10px] text-gray-500 tracking-widest">FOLLOW US</span>\
+                <a href="https://www.instagram.com/within.share/" target="_blank" class="ig-link" aria-label="Instagram">\
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">\
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>\
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>\
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>\
+                    </svg>\
+                </a>\
+            </div>\
+        </section>\
+\
+        <footer class="py-16 text-center border-t border-black bg-white">\
+            <p id="download-trigger" onclick="downloadThisFile()" class="text-[9px] futura tracking-[0.6em]">within\'92 share salon</p>\
+        </footer>\
+    </div>\
+\
+    <script>\
+        function switchTab(tabName) \{\
+            const tabs = ['price', 'notes'];\
+            tabs.forEach(t => \{\
+                document.getElementById('tab-' + t).classList.add('hidden');\
+                document.getElementById('btn-' + t).classList.remove('active');\
+            \});\
+            document.getElementById('tab-' + tabName).classList.remove('hidden');\
+            document.getElementById('btn-' + tabName).classList.add('active');\
+            window.scrollTo(\{ top: 0, behavior: 'smooth' \});\
+        \}\
+\
+        // \uc0\u33258 \u21205 \u19979 \u36617 \u21151 \u33021 \
+        function downloadThisFile() \{\
+            const htmlContent = document.documentElement.outerHTML;\
+            const blob = new Blob([htmlContent], \{ type: 'text/html' \});\
+            const url = window.URL.createObjectURL(blob);\
+            const a = document.createElement('a');\
+            a.href = url;\
+            a.download = 'within_price_list.html';\
+            document.body.appendChild(a);\
+            a.click();\
+            window.URL.revokeObjectURL(url);\
+            document.body.removeChild(a);\
+        \}\
+    </script>\
+</body>\
+</html>}
